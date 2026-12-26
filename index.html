@@ -12,6 +12,15 @@
   <link rel="canonical" href="https://loancustomercare.github.io/flexibee-sathi-loan-app/">
   <link rel="stylesheet" href="style.css">
   <style>
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      object-fit: contain;
+      background: #ffffff;
+      border: 1px solid #e2eaf2;
+      flex-shrink: 0;
+    }
     .highlight-call-box {
       border: 2px solid #fbbf24;
       background: linear-gradient(180deg, #0f172a, #1e293b);
@@ -80,7 +89,13 @@
 <body>
 <header class="site-header">
   <a class="brand" href="index.html" aria-label="FlexiBee Sathi information home">
-    <span class="brand-mark">FB</span>
+    <img
+      src="logo.png"
+      alt="Site Logo"
+      class="brand-logo"
+      onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+    >
+    <span class="brand-mark" style="display:none;">FB</span>
     <span><strong>FlexiBee–Sathi</strong><small>INDEPENDENT INFORMATION</small></span>
   </a>
   <nav aria-label="Main navigation">
