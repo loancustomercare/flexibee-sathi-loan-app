@@ -15,6 +15,6 @@ Static GitHub Pages site containing:
 This is an independent information page, not the official Fintrace/FlexiBee–Sathi website. The supplied phone number `7667142217` is explicitly marked unverified and is not described as an official customer-care number. The official Fintrace support email and business details should be rechecked on the official contact page before publication.
 
 Official sources reviewed:
-- https://www.fintracetech.com/
-- https://www.fintracetech.com/contact.html
-- https://www.fintracetech.com/lending-partner.html
+- https://www.loanapp.com/
+- https://www.loanapp.com/contact.html
+- https://www.loanapp.com/lending-partner.html
